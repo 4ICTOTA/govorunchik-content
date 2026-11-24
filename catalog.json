@@ -1,85 +1,158 @@
 {
-  "schemaVersion": 1,
-  "revision": 2,
+  "schemaVersion": 2,
+  "revision": 3,
   "directions": [
+    {
+      "id": "articulation",
+      "title": "Артикуляционная гимнастика",
+      "subtitle": "Движения языка и губ",
+      "entries": []
+    },
     {
       "id": "whistling",
       "title": "Свистящие",
-      "subtitle": "С · Сь · З · Зь · Ц",
-      "sounds": [
+      "entries": [
         {
           "id": "s",
-          "label": "С"
-        },
-        {
-          "id": "s-soft",
-          "label": "Сь"
+          "phonemes": [
+            {
+              "id": "s",
+              "label": "С",
+              "soft": false
+            },
+            {
+              "id": "s-soft",
+              "label": "Сь",
+              "soft": true
+            }
+          ],
+          "song": "песенка водички"
         },
         {
           "id": "z",
-          "label": "З"
-        },
-        {
-          "id": "z-soft",
-          "label": "Зь"
+          "phonemes": [
+            {
+              "id": "z",
+              "label": "З",
+              "soft": false
+            },
+            {
+              "id": "z-soft",
+              "label": "Зь",
+              "soft": true
+            }
+          ],
+          "song": "песенка комарика"
         },
         {
           "id": "ts",
-          "label": "Ц"
+          "phonemes": [
+            {
+              "id": "ts",
+              "label": "Ц",
+              "soft": false
+            }
+          ]
         }
-      ]
+      ],
+      "coverEntryId": "s"
     },
     {
       "id": "sibilants",
       "title": "Шипящие",
-      "subtitle": "Ш · Ж · Ч · Щ",
-      "sounds": [
+      "entries": [
         {
           "id": "sh",
-          "label": "Ш"
+          "phonemes": [
+            {
+              "id": "sh",
+              "label": "Ш",
+              "soft": false
+            }
+          ]
         },
         {
           "id": "zh",
-          "label": "Ж"
+          "phonemes": [
+            {
+              "id": "zh",
+              "label": "Ж",
+              "soft": false
+            }
+          ],
+          "song": "песенка жука"
         },
         {
           "id": "ch",
-          "label": "Ч"
+          "phonemes": [
+            {
+              "id": "ch",
+              "label": "Ч",
+              "soft": true
+            }
+          ],
+          "song": "песенка паровозика"
         },
         {
           "id": "sch",
-          "label": "Щ"
+          "phonemes": [
+            {
+              "id": "sch",
+              "label": "Щ",
+              "soft": true
+            }
+          ]
         }
-      ]
+      ],
+      "coverEntryId": "sh"
     },
     {
       "id": "sonorants",
       "title": "Сонорные",
-      "subtitle": "Р · Рь · Л · Ль",
-      "sounds": [
-        {
-          "id": "r",
-          "label": "Р"
-        },
-        {
-          "id": "r-soft",
-          "label": "Рь"
-        },
+      "entries": [
         {
           "id": "l",
-          "label": "Л"
+          "phonemes": [
+            {
+              "id": "l",
+              "label": "Л",
+              "soft": false
+            }
+          ]
         },
         {
           "id": "l-soft",
-          "label": "Ль"
+          "phonemes": [
+            {
+              "id": "l-soft",
+              "label": "Ль",
+              "soft": true
+            }
+          ]
+        },
+        {
+          "id": "r",
+          "phonemes": [
+            {
+              "id": "r",
+              "label": "Р",
+              "soft": false
+            }
+          ],
+          "song": "песенка моторчика"
+        },
+        {
+          "id": "r-soft",
+          "phonemes": [
+            {
+              "id": "r-soft",
+              "label": "Рь",
+              "soft": true
+            }
+          ]
         }
-      ]
-    },
-    {
-      "id": "articulation",
-      "title": "Артикуляционные упражнения",
-      "subtitle": "Движения языка и губ",
-      "sounds": []
+      ],
+      "coverEntryId": "r"
     }
   ],
   "packages": [
@@ -88,7 +161,8 @@
       "version": "1.0.0",
       "title": "Проверка офлайн-загрузки",
       "description": "Небольшой технический набор для проверки скачивания и хранения. Учебных упражнений в нём нет.",
-      "source": "packages/technical-preview"
+      "source": "packages/technical-preview",
+      "publishedRevision": 2
     }
   ]
 }
