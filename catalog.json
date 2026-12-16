@@ -155,14 +155,5 @@
       "coverEntryId": "r"
     }
   ],
-  "packages": [
-    {
-      "id": "technical-preview",
-      "version": "1.0.0",
-      "title": "Проверка офлайн-загрузки",
-      "description": "Небольшой технический набор для проверки скачивания и хранения. Учебных упражнений в нём нет.",
-      "source": "packages/technical-preview",
-      "publishedRevision": 2
-    }
-  ]
+  "packages": []
 }
