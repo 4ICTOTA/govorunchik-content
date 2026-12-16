@@ -1,8 +1,8 @@
-# Говорушкин — бесплатные материалы
+# Говорунчик — бесплатные материалы
 
-Публичный каталог файлов Android-приложения «Говорушкин».
+Публичный каталог файлов Android-приложения «Говорунчик».
 Исходники приложения и backend находятся в приватном репозитории
-`govorushkin-app`. Информация о проекте доступна на [публичном сайте](https://4ictota.github.io/govorushkin/).
+`govorunchik-app`. Информация о проекте доступна на [публичном сайте](https://4ictota.github.io/govorunchik/).
 
 Сейчас опубликован только нейтральный технический набор для проверки
 скачивания и офлайн-хранения. Учебных упражнений, персональных данных,
@@ -27,23 +27,23 @@
 
 ## Проверка и публикация владельцем
 
-Из соседнего приватного проекта govorushkin-app:
+Из соседнего приватного проекта govorunchik-app:
 
 ```sh
-fvm dart run tool/content.dart build ../govorushkin-content
-fvm dart run tool/content.dart publish ../govorushkin-content
+fvm dart run tool/content.dart build ../govorunchik-content
+fvm dart run tool/content.dart publish ../govorunchik-content
 ```
 
 Одна реализация валидатора используется инструментом и приложением.
 Публикуйте из чистого рабочего дерева. Исходный коммит должен совпадать
-с удалённым `main` репозитория `4ICTOTA/govorushkin-content`.
+с удалённым `main` репозитория `4ICTOTA/govorunchik-content`.
 Инструмент сначала загружает полный черновик релиза, затем публикует его.
 
 Оба каталога генерируются из одного исходника.
 
-- [Формат v2](https://github.com/4ICTOTA/govorushkin-content/releases/latest/download/catalog-v2.json)
+- [Формат v2](https://github.com/4ICTOTA/govorunchik-content/releases/latest/download/catalog-v2.json)
   используется новой сборкой.
-- [Формат v1](https://github.com/4ICTOTA/govorushkin-content/releases/latest/download/catalog.json)
+- [Формат v1](https://github.com/4ICTOTA/govorunchik-content/releases/latest/download/catalog.json)
   сохраняет совместимость со старой сборкой.
 
 Методические материалы и условия их использования пока не определены.
