@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "revision": 7,
+  "revision": 8,
   "directions": [
     {
       "id": "articulation",
@@ -158,7 +158,7 @@
   "packages": [
     {
       "id": "hard-l",
-      "version": "1.2.0",
+      "version": "1.2.1",
       "title": "Твёрдый звук [л]",
       "description": "Гимнастика, песенка самолётика, молоточки, слова в картинках, чистоговорки и стихи.",
       "source": "packages/hard-l",
