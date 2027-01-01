@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "id": "plane-song",
+  "title": "Песенка самолётика",
+  "direction": "sonorants",
+  "entryId": "l",
+  "phonemeIds": [
+    "l"
+  ],
+  "instruction": "Тяни «Л-л-л…», пока самолётик летит.",
+  "cards": [
+    {
+      "id": "flight",
+      "blocks": [
+        {
+          "type": "guidedFlight",
+          "assetPath": "media/plane.webp",
+          "finishAssetPath": "media/plane-finish.webp",
+          "backgroundPath": "media/valley.webp",
+          "durationMs": 3000,
+          "cue": "Л-л-л…",
+          "repetitions": 6,
+          "restMs": 3000,
+          "style": "plane"
+        }
+      ]
+    }
+  ]
+}

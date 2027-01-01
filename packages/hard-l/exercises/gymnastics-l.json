@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "id": "gymnastics-l",
+  "title": "Артикуляционная гимнастика",
+  "direction": "sonorants",
+  "entryId": "l",
+  "phonemeIds": [
+    "l"
+  ],
+  "instruction": "Выполняй упражнения перед зеркалом.",
+  "cards": [
+    {
+      "id": "gymnastics",
+      "blocks": [
+        {
+          "type": "gymnastics",
+          "assetPath": "media/hero-mirror.webp",
+          "steps": [
+            {
+              "pose": "window",
+              "title": "Окошечко",
+              "instruction": "Улыбнись и широко открой рот.\nПусть язычок лежит внизу.",
+              "assetPath": "media/window.webp"
+            },
+            {
+              "pose": "fence",
+              "title": "Заборчик",
+              "instruction": "Сомкни зубки. Улыбнись так,\nчтобы их было видно.",
+              "assetPath": "media/fence.webp"
+            },
+            {
+              "pose": "brush",
+              "title": "Почисти верхние зубки",
+              "instruction": "Кончиком языка почисти\nверхние зубки изнутри.",
+              "assetPath": "media/teeth.webp"
+            },
+            {
+              "pose": "paint",
+              "title": "Маляр",
+              "instruction": "Води кончиком языка по нёбу,\nкак кисточкой.",
+              "assetPath": "media/painter.webp"
+            },
+            {
+              "pose": "sail",
+              "title": "Парус",
+              "instruction": "Поставь кончик языка\nна бугорки за верхними зубами.",
+              "assetPath": "media/sail.webp"
+            },
+            {
+              "pose": "mushroom",
+              "title": "Грибок",
+              "instruction": "«Приклей» широкий язык к нёбу.\nМедленно открой рот.",
+              "assetPath": "media/mushroom.webp"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 2,
+  "id": "syllable-hammers",
+  "title": "Молоточки",
+  "direction": "sonorants",
+  "entryId": "l",
+  "phonemeIds": ["l"],
+  "instruction": "Стучи кулачком по кулачку и произноси слоги.",
+  "cards": [
+    {
+      "id": "hammers",
+      "blocks": [
+        {
+          "type": "syllableHammers",
+          "syllables": ["ЛА", "ЛО", "ЛУ", "ЛЭ", "ЛЫ"],
+          "assetPath": "media/hammer-cover.webp",
+          "shirtPath": "media/hammer-shirt.webp",
+          "sleevePath": "media/hammer-sleeve.webp",
+          "forearmPath": "media/hammer-forearm.webp",
+          "fistPath": "media/hammer-fist.webp"
+        }
+      ]
+    }
+  ]
+}

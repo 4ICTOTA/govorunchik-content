@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 2,
+  "id": "word-pictures",
+  "title": "Назови картинку",
+  "direction": "sonorants",
+  "entryId": "l",
+  "phonemeIds": [
+    "l"
+  ],
+  "instruction": "Выбери слог и называй картинки.",
+  "cards": [
+    {
+      "id": "pictures",
+      "blocks": [
+        {
+          "type": "wordPictures",
+          "sets": [
+            {
+              "syllable": "ЛА",
+              "guessMs": 2000,
+              "repeatMs": 3000,
+              "words": [
+                {
+                  "word": "ЛА́МПА",
+                  "assetPath": "media/lamp.webp"
+                },
+                {
+                  "word": "ЛА́ПА",
+                  "assetPath": "media/paw.webp"
+                },
+                {
+                  "word": "ЛА́ВКА",
+                  "assetPath": "media/bench.webp"
+                },
+                {
+                  "word": "ЛА́МА",
+                  "assetPath": "media/llama.webp"
+                },
+                {
+                  "word": "ЮЛА́",
+                  "assetPath": "media/top.webp"
+                },
+                {
+                  "word": "ПИЛА́",
+                  "assetPath": "media/saw.webp"
+                },
+                {
+                  "word": "ИГЛА́",
+                  "assetPath": "media/needle.webp"
+                },
+                {
+                  "word": "МЕТЛА́",
+                  "assetPath": "media/broom.webp"
+                }
+              ]
+            },
+            {
+              "syllable": "ЛО",
+              "guessMs": 2000,
+              "repeatMs": 3000,
+              "words": [
+                {
+                  "word": "ЛО́ДКА",
+                  "assetPath": "media/boat.webp"
+                },
+                {
+                  "word": "ЛО́КОТЬ",
+                  "assetPath": "media/elbow.webp",
+                  "hint": "Где сгибается рука?"
+                },
+                {
+                  "word": "ЛО́МТИК",
+                  "assetPath": "media/slice.webp",
+                  "hint": "Кусочек хлеба"
+                },
+                {
+                  "word": "ДУПЛО́",
+                  "assetPath": "media/hollow.webp",
+                  "hint": "Дом белки в дереве"
+                },
+                {
+                  "word": "ПИЛО́Т",
+                  "assetPath": "media/pilot.webp",
+                  "hint": "Кто ведёт самолёт?"
+                },
+                {
+                  "word": "КУЛО́Н",
+                  "assetPath": "media/pendant.webp",
+                  "hint": "Что висит на цепочке?"
+                }
+              ]
+            },
+            {
+              "syllable": "ЛУ",
+              "guessMs": 2000,
+              "repeatMs": 3000,
+              "words": [
+                {
+                  "word": "ЛУ́ПА",
+                  "assetPath": "media/lens.webp"
+                },
+                {
+                  "word": "ЛУ́К",
+                  "assetPath": "media/onion.webp"
+                },
+                {
+                  "word": "ЛУ́НКА",
+                  "assetPath": "media/ice-hole.webp",
+                  "hint": "Отверстие во льду"
+                },
+                {
+                  "word": "КАБЛУ́К",
+                  "assetPath": "media/heel.webp",
+                  "hint": "Что под пяткой?"
+                },
+                {
+                  "word": "ВАЛУ́Н",
+                  "assetPath": "media/boulder.webp",
+                  "hint": "Очень большой камень"
+                },
+                {
+                  "word": "ГОЛУ́БКА",
+                  "assetPath": "media/dove.webp",
+                  "hint": "Как зовут маму голубят?"
+                }
+              ]
+            },
+            {
+              "syllable": "ЛЫ",
+              "guessMs": 2000,
+              "repeatMs": 3000,
+              "words": [
+                {
+                  "word": "ЛЫ́КО",
+                  "assetPath": "media/bast.webp",
+                  "definition": "Полоски липовой коры"
+                },
+                {
+                  "word": "ПОЛЫ́",
+                  "assetPath": "media/floors.webp",
+                  "hint": "Что моют шваброй?"
+                },
+                {
+                  "word": "УГЛЫ́",
+                  "assetPath": "media/corners.webp",
+                  "hint": "Что отмечено точками?"
+                },
+                {
+                  "word": "КОТЛЫ́",
+                  "assetPath": "media/cauldrons.webp",
+                  "hint": "В них варят кашу"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
