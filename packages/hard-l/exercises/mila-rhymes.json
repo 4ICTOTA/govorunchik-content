@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 2,
+  "id": "mila-rhymes",
+  "title": "Чистоговорки с Милой",
+  "direction": "sonorants",
+  "entryId": "l",
+  "phonemeIds": [
+    "l"
+  ],
+  "instruction": "Скажи слоги, потом фразу.",
+  "cards": [
+    {
+      "id": "rhymes",
+      "blocks": [
+        {
+          "type": "syllableRhymes",
+          "leadMs": 300,
+          "beatMs": 700,
+          "pauseMs": 360,
+          "phraseMs": 4000,
+          "lines": [
+            {
+              "syllable": "ЛА",
+              "phrase": "Мила маме помогла.",
+              "assetPath": "media/mila-help.webp"
+            },
+            {
+              "syllable": "ЛЫ",
+              "phrase": "Мила вымыла полы.",
+              "assetPath": "media/mila-floor.webp"
+            },
+            {
+              "syllable": "ЛО",
+              "phrase": "Ловко вымыла окно.",
+              "assetPath": "media/mila-window.webp"
+            },
+            {
+              "syllable": "ЛУ",
+              "phrase": "Мила полола лук.",
+              "assetPath": "media/mila-onions.webp"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

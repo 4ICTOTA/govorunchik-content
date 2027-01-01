@@ -1,6 +1,6 @@
 {
   "schemaVersion": 3,
-  "revision": 5,
+  "revision": 6,
   "directions": [
     {
       "id": "articulation",
@@ -158,10 +158,17 @@
   "packages": [
     {
       "id": "hard-l",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "title": "Твёрдый звук [л]",
-      "description": "Гимнастика, песенка самолётика, молоточки и слова в картинках.",
-      "source": "packages/hard-l"
+      "description": "Гимнастика, песенка самолётика, молоточки, слова в картинках и чистоговорки.",
+      "source": "packages/hard-l",
+      "exerciseOrder": [
+        "gymnastics-l",
+        "plane-song",
+        "syllable-hammers",
+        "word-pictures",
+        "mila-rhymes"
+      ]
     }
   ]
 }
