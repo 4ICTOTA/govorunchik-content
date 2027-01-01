@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 2,
+  "id": "picture-poems",
+  "title": "Стихи в картинках",
+  "direction": "sonorants",
+  "entryId": "l",
+  "phonemeIds": [
+    "l"
+  ],
+  "instruction": "Выбери стишок",
+  "cards": [
+    {
+      "id": "poems",
+      "blocks": [
+        {
+          "type": "picturePoems",
+          "poems": [
+            {
+              "title": "Всё бело-бело-бело",
+              "lineMs": 4500,
+              "scenes": [
+                {
+                  "assetPath": "media/poem-snow-1.webp",
+                  "lines": [
+                    "Всё бело-бело-бело,",
+                    "Много снега намело."
+                  ]
+                },
+                {
+                  "assetPath": "media/poem-snow-2.webp",
+                  "lines": [
+                    "Вот весёлые деньки,",
+                    "Все на санки и коньки."
+                  ]
+                }
+              ]
+            },
+            {
+              "title": "Лада искала булавку",
+              "lineMs": 4500,
+              "scenes": [
+                {
+                  "assetPath": "media/poem-lada-1.webp",
+                  "lines": [
+                    "Лада искала булавку,",
+                    "Булавка упала под лавку."
+                  ]
+                },
+                {
+                  "assetPath": "media/poem-lada-2.webp",
+                  "lines": [
+                    "Под лавкой искать было лень,",
+                    "Искала булавку весь день."
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
